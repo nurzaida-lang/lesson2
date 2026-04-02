@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<style>
+		.box{
+			width: 400px;
+			height: 400px;
+			border: 2px solid black;
+			border-radius: 20px;
+			margin: auto;
+			margin-top: 200px;
+			overflow: hidden;
+			cursor: pointer;
+			position: relative;
+		}
+		.box:hover .text{
+			margin-right: -10px;
+			transition: 2s;
+
+		}
+		.box:hover .img{
+			margin-left: 0px;
+			transition: 2s;
+		}
+		.img{
+			width: 370px;
+			height: 400px;
+			border: 2px solid black;
+			border-radius: 20px;
+			margin-left: -150px;
+			
+
+		}
+		.img:hover{
+			margin-left: 0px;
+		}
+		.text{
+			width: 200px;
+			height: 800px;
+			margin-top: -400px;
+			margin-left: 55%;
+		}
+		h1,h6,h3{
+			padding: 5px;
+		}
+		h3{
+			color: blue;
+		}
+		.but{
+			background-color: blue;
+			color: white;
+			width: 150px;
+			height: 30px;
+			border-radius: 10px;
+			margin-top: 70px;
+			margin-left: 10px;
+			cursor: pointer;
+		}
+		.text:hover{
+			transform: translateX(-100%);
+			transition: 3s;
+		}
+		.box:hover .but{
+			background-color: green;
+			color: black;
+			box-shadow: 0px 0px 20px red;
+		}
+	</style>
+</head>
+<body>
+	<div class="box">
+		<img class="img" src="https://imgproxy.onliner.by/hJQsMQru4xCuszGSjtw89Ekht0pKIrixYyTH-wtZr4g/w:170/h:250/z:2/f:jpg/aHR0cHM6Ly9jb250/ZW50Lm9ubGluZXIu/YnkvY2F0YWxvZy9k/ZXZpY2Uvb3JpZ2lu/YWwvY2NjYzQ3YzE2/MWY3YmJkNzY1Yzg0/ZTU0ZjYyYjIzOTYu/cG5n">
+		<div class=" text">
+			<h1 >Азиатская пицца</h1>
+			<h6 >Курица, Соус Терияки, Сыр моцарелла, Пепперони, Сладкий перец, Кунжут, Томаты</h6>
+			<h3 >От 400 сом</h3>
+			<br><br>
+			<button class="but">Заказать</button>
+		</div>
+	</div>
+
+</body>
+</html>
